@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Global Movie News</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {font-family: Arial; margin:0; background:#f4f4f4;}
+    header {background:#111; color:white; padding:15px; text-align:center;}
+    nav {background:#222; padding:10px; text-align:center;}
+    nav a {color:white; margin:10px; text-decoration:none;}
+    .container {padding:20px;}
+    .post {background:white; padding:15px; margin-bottom:15px; border-radius:5px;}
+    footer {background:#111; color:white; text-align:center; padding:10px;}
+    .affiliate {background:#ffe9b3; padding:10px; margin-top:10px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Global Movie News & Earning Tips</h1>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Hollywood</a>
+  <a href="#">Bollywood</a>
+  <a href="#">Online Earning</a>
+</nav>
+
+<div class="container">
+
+  <div class="post">
+    <h2>Latest Hollywood Movie Update</h2>
+    <p>Hollywood ki nayi blockbuster movie release ho chuki hai...</p>
+  </div>
+
+  <div class="post">
+    <h2>Bollywood Breaking News</h2>
+    <p>Bollywood star ki upcoming film ka teaser viral ho raha hai...</p>
+  </div>
+
+  <div class="post">
+    <h2>Online Earning Guide 2026</h2>
+    <p>Ghar baithe paise kamane ke 5 tareeke...</p>
+    
+    <div class="affiliate">
+      <b>Recommended Tool:</b> 
+      <a href="#">Click here to start earning</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Global Movie News | All Rights Reserved
+</footer>
+
+</body>
+</html>
